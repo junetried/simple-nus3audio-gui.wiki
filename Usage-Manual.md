@@ -1,3 +1,4 @@
+![Main program](https://github.com/EthanWeegee/simple-nus3audio-gui/blob/main/images/with%20file.png)
 # UI Reference
 ## File
 ### New
@@ -37,6 +38,7 @@ Play the currently selected sound. See [Playback Limits](#playback-limits).
 ### Stop
 Stop the current playback.
 # Editing Sound Properties
+![Appearance of the Properties window](https://github.com/EthanWeegee/simple-nus3audio-gui/blob/main/images/properties.png)
 ## Name
 The unique name of the sound.
 ## Loop
