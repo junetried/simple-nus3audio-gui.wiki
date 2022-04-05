@@ -46,20 +46,16 @@ Toggle looping of the sound.
 
 When the sound plays, it will play from start to the end of the loop and continue from the beginning of the loop. The beginning of the loop must be placed before the end of the loop.
 
-Loop positions are measured in samples. It is recommended that you use [Audacity](https://www.audacityteam.org/) for creating and testing loops.
+Loop positions are measured in samples. It is recommended that you use [Audacity](https://www.audacityteam.org/) for creating and finalizing loops.
 
 If resampling has occurred, samples will be different from the input file. See [Sample Rate Limits](#sample-rate-limits).
 
-Loop data is currently not read from nus3audio files when opening. If a nus3audio file is opened and then overwritten, the loop configuration is lost.
+Loop data is currently only read from nus3audio files when opening **if** vgmstream is properly configured and working. If vgmstream fails to read the metadata for any reason (the path is configured wrong, vgmstream crashed, etc.) the error will be silently ignored and the loop will not be present.
 ## Format
 IDSP or LOPUS choices.
 
 IDSP is used for lower-quality sound effects. LOPUS is used for high-quality music.
 # Notes
-## Playback Limits
-Playing audio will play the audio in its entirety once and stop. It will *not* preview a loop, can *not* be used to seek, and can *not* be paused.
-
-If you are creating loops, it is recommended that you use [Audacity](https://www.audacityteam.org/) for creating and testing loops.
 ## Sample Rate Limits
 The LOPUS format requires a specific sample rate, one of:
 - 8 kHz
