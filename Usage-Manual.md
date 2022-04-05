@@ -1,5 +1,9 @@
 ![Main program](https://github.com/EthanWeegee/simple-nus3audio-gui/blob/main/images/with%20file.png)
 # UI Reference
+## Seekbar
+The seekbar will show the position of playing audio relative to the full length of the audio. If a loop is set and the end point is before the end of the audio, the seekbar will instead be relative to the length from the beginning of the loop *to the end of the audio.*
+
+The seekbar is interactable. Click and drag to move the slider, and playback will 'seek' to the new position.
 ## File
 ### New
 Reset the state of the application.
