@@ -56,9 +56,11 @@ If resampling has occurred, samples will be different from the input file. See [
 
 Loop data is currently only read from nus3audio files when opening **if** vgmstream is properly configured and working. If vgmstream fails to read the metadata for any reason (the path is configured wrong, vgmstream crashed, etc.) the error will be silently ignored and the loop will not be present.
 ## Format
-IDSP or LOPUS choices.
+These choices:
 
-IDSP is used for lower-quality sound effects. LOPUS is used for high-quality music.
+- **IDSP**, used for lower-quality sound effects
+- **LOPUS**, used for high-quality music
+- **BIN**, used for any binary data that isn't audio (See [Binary Data](#binary-data))
 # Notes
 ## Sample Rate Limits
 The LOPUS format requires a specific sample rate, one of:
@@ -71,3 +73,7 @@ The LOPUS format requires a specific sample rate, one of:
 If an opened audio file does not match one of these sample rates, it is first resampled to the next highest sample rate (or 48 kHz if the sample rate exceeds this range). This shouldn't noticeably affect audio, but is important to keep in mind if working with looping.
 
 If your audio sample rate is not one of these values, you can [export](#export-single-sound) the audio after replacing it to get the now-resampled file.
+## Binary data
+If any file imported (from a nus3audio or otherwise) fails to decode using vgmstream or VGAudioCli for any reason (it isn't audio, there was an error decoding, etc.), it will fall back to binary format. The error that was generated will be printed to stderr, but not presented otherwise.
+
+Binary data can be saved back to the nus3audio safely, but cannot be played as audio or looped. Loop configuration is disabled while binary format is selected.
