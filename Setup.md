@@ -1,4 +1,4 @@
-Download the [latest release of simple-nus3audio-gui](https://github.com/EthanWeegee/simple-nus3audio-gui/releases/latest) and extract it somewhere. VGAudioCli is bundled from a build found [here](https://ci.appveyor.com/project/Thealexbarney/VGAudio/build/artifacts) and will be required.
+Download the [latest release of simple-nus3audio-gui](https://github.com/junetried/simple-nus3audio-gui/releases/latest) and extract it somewhere. VGAudioCli is bundled from a build found [here](https://ci.appveyor.com/project/Thealexbarney/VGAudio/build/artifacts) and will be required.
 
 Optionally, [vgmstream](https://github.com/vgmstream/vgmstream) enables faster decoding (which means opening nus3audio files, especially large ones, faster) and reading loop metadata. Without it, loop information can only be saved, and when opening a nus3audio file, loop information is lost.
 
@@ -14,4 +14,4 @@ In order to change the runtime after the first start, go to `Edit` → `Configur
 
 ### For MacOS users
 
-I haven't tested this program on MacOS. With that in mind, this program should still work in MacOS, provided you have the prerequisites described above. If it doesn't, please open [an issue](https://github.com/EthanWeegee/simple-nus3audio-gui/issues) describing what went wrong.
+I haven't tested this program on MacOS. With that in mind, this program should still work in MacOS, provided you have the prerequisites described above. If it doesn't, please open [an issue](https://github.com/junetried/simple-nus3audio-gui/issues) describing what went wrong.
