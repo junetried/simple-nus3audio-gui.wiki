@@ -1,4 +1,4 @@
-![Main program](https://github.com/EthanWeegee/simple-nus3audio-gui/blob/main/images/with%20file.png)
+![Main program](https://github.com/junetried/simple-nus3audio-gui/blob/main/images/with%20file.png)
 # UI Reference
 ## Seekbar
 The seekbar will show the position of playing audio relative to the full length of the audio. If a loop is set and the end point is before the end of the audio, the seekbar will instead be relative to the length from the beginning of the loop *to the end of the audio.*
@@ -33,7 +33,7 @@ The audio file can be a format of `.ogg` (Vorbis, not Opus), `flac`, `.wav`, `.m
 ### Configure VGAudioCli path
 Change the path to the VGAudioCli executable.
 ### Configure .NET runtime path
-Change the path to the .NET runtime executable. See [Setup/For non-Windows users](https://github.com/EthanWeegee/simple-nus3audio-gui/wiki/Setup#for-non-windows-users).
+Change the path to the .NET runtime executable. See [Setup/For non-Windows users](https://github.com/junetried/simple-nus3audio-gui/wiki/Setup#for-non-windows-users).
 
 This option is exclusive to non-Windows platforms.
 ## Playback
@@ -42,7 +42,7 @@ Play the currently selected sound. See [Playback Limits](#playback-limits).
 ### Stop
 Stop the current playback.
 # Editing Sound Properties
-![Appearance of the Properties window](https://github.com/EthanWeegee/simple-nus3audio-gui/blob/main/images/properties.png)
+![Appearance of the Properties window](https://github.com/junetried/simple-nus3audio-gui/blob/main/images/properties.png)
 ## Name
 The unique name of the sound.
 ## Loop
